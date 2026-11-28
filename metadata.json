@@ -1,0 +1,6 @@
+{
+  "name": "Green Energy Skardu",
+  "description": "Turnkey solar installations, hybrid inverters, DC converters, electric vs solar bill comparison calculator, online PDF quotations, and site survey bookings in Skardu, Gilgit-Baltistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
